@@ -4,4 +4,4 @@ This Plugin contains commands and a API!
 
 This plugin will be further developed from time to time.
 
-API documantation? Here: ---
+API documantation? Here: [API Documantation](https://github.com/supercrafter333/BlockAPI/wiki/Documantation)
