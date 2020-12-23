@@ -33,13 +33,13 @@ _Please set `BlockAPI::getBlockManager($player)` in front of all code lines here
 ``getReason()`` _Get the reasonm of the Block!_
 
 Block Example:
-```php
+``php
 $amount = $args[];
 $reason = $args[];
 BlockAPI::getBlockManager($player)->setBlockTime($amount, "minutes");
 BlockAPI::getBlockManager($player)->setBlockReason($reason);
 BlockAPI::getBlockManager($player)->setBlocker($player);
 $blockmgr = BlockAPI::getBlockManager($player);
-$player->close("", "You was blocker\nBlocker:" . $blockmgr->getBlocker() . "\nReason:" . $blockmgr->getReason() . "\nBlocket to:" . $blockmgr->getBlockTime());```
+$player->close("", "You was blocker\nBlocker:" . $blockmgr->getBlocker() . "\nReason:" . $blockmgr->getReason() . "\nBlocket to:" . $blockmgr->getBlockTime());``
 
 ## This Documantation where completed soon!
