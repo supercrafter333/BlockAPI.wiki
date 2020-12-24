@@ -57,7 +57,7 @@ _Please set `BlockAPI::getUnblockManager($playernameasstring)` in front of all c
 
 ``checkBlockStatus($playernameasstring)`` _Check if the player is blocked or not blocked! Not Blocked: true  Blocked: false_
 
-``unBlock($playernameasstring)`` _Unblcok a player! Was unblocked: true  Was not blocked: false_
+``unBlock($playernameasstring)`` _Unblock a player! Was unblocked: true  Was not blocked: false_
 
 Unblock Example:
 ```php
