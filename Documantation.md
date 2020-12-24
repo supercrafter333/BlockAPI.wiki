@@ -44,7 +44,7 @@ BlockAPI::getBlockManager($player)->setBlocker($player);
 $blockmgr = BlockAPI::getBlockManager($player);
 $player->close("", "You was blocker\nBlocker:" . $blockmgr->getBlocker() . "\nReason:" . $blockmgr->getReason() . "\nBlocket to:" . $blockmgr->getBlockTime());
 ```
-checkBlockStatus Example:
+CheckBlockStatus Example:
 ```php
 if(BlockAPI::getBlockManager($player)->checkBlockStatus($player) == true) {
     BlockAPI::getUnblockManager($playernameasstring)->unBlock();
@@ -59,7 +59,7 @@ _Please set `BlockAPI::getUnblockManager($playernameasstring)` in front of all c
 
 ``unBlock($playernameasstring)`` _Unblcok a player! Was unblocked: true  Was not blocked: false_
 
-Unblock example:
+Unblock Example:
 ```php
 if(BlockAPI::getUnblockManager($playernameasstring)->checkBlockStatus($playernameasstring) == true) {
     BlockAPI::getUnblockManager($playernameasstring)->unBlock();
